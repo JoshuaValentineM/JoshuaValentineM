@@ -19,30 +19,13 @@ I enjoy learning new technologies, solving practical problems, and turning ideas
 ## 🛠️ Tech & Tools
 
 **Mobile Development**
-
-* Swift
-* SwiftUI
-* Xcode
-* iOS Development
-* Flutter (Dart)
+Swift, SwiftUI, Xcode, Flutter (Dart)
 
 **Software Development**
-
-* Git
-* GitHub
-* REST APIs
-* Software Development Fundamentals
-* Node.JS
-* Laravel
-* SQL
-* Docker
+Git, GitHub, REST APIs, Node.JS, Laravel, SQL, Docker
 
 **Other Experience**
-
-* Automation
-* Business Operations
-* Product Development
-* Collaborative Problem Solving
+Automation, Business Operations, Product Development, Collaborative Problem Solving
 
 ## 🚀 What I'm Looking For
 
